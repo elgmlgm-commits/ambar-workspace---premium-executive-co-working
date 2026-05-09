@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Instrument+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Cormorant Garamond", serif;
+}
+
+:root {
+  --muted-teal: #7BB084;
+  --deep-teal: #3F6960;
+  --mint-cream: #F2F7F2;
+  --dark-text: #24322C;
+  --secondary-text: #5A6B64;
+  --soft-border: #DDE7DE;
+  --white: #FFFFFF;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: var(--mint-cream);
+  color: var(--dark-text);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.bg-muted-teal { background-color: var(--muted-teal); }
+.bg-deep-teal { background-color: var(--deep-teal); }
+.bg-mint-cream { background-color: var(--mint-cream); }
+
+.text-muted-teal { color: var(--muted-teal); }
+.text-deep-teal { color: var(--deep-teal); }
+.text-mint-cream { color: var(--mint-cream); }
+.text-dark { color: var(--dark-text); }
+.text-secondary { color: var(--secondary-text); }
+
+.border-soft { border-color: var(--soft-border); }
+.border-deep { border-color: var(--deep-teal); }
+.border-muted { border-color: var(--muted-teal); }
+
+.grain-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none;
+  opacity: 0.02;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--mint-cream);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--deep-teal);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--muted-teal);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--soft-border);
+}
+
+.luxury-shadow {
+  box-shadow: 0 20px 50px rgba(36, 50, 44, 0.08);
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
